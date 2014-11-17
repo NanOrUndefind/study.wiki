@@ -1,4 +1,4 @@
-## 关于盒子垂直居中实践 in Html5
+## <a href="http://jsbin.com/fowaya/34/edit" target="_blank">关于盒子垂直居中实践 in Html5</a>
 
 ### 1. 盒子模型结构
 ![盒模型 结构展示图](http://s6.mogucdn.com/pic/141117/1aq06z_ieygkyjymq2gcnbzmqytambqmeyde_515x302.png)
@@ -56,7 +56,7 @@ box－origent所具有的属性：
    }
 </pre>
 box-orient中，inline-axis是默认值。且horizontal与inline-axis的表现，让子元素横排；而vertical与block-axis的表现，让元素竖列。
- <a href="http://jsbin.com/bipaka/99/edit" title＝"box－origent子元素排列测试" target="_blank">box－origent子元素排列测试</a><p>
+ <a href="http://jsbin.com/bipaka/125/edit" title＝"box－origent子元素排列测试" target="_blank">box－origent子元素排列测试</a><p>
 这么看来元素可以竖列排序，貌似可以实现水平垂直居中，尝试一发 <a href="http://jsbin.com/fowaya/14/edit" title＝"box－origent尝试组合垂直居中体验" target="_blank">box－origent尝试组合垂直居中体验</a><p> 
 ![div垂直居中](http://s8.mogucdn.com/pic/141117/1aq06z_ieydoylbmfrtonjzmqytambqmeyde_391x392.png)<p>
 html代码:<p>
@@ -111,7 +111,7 @@ box-align盒子对齐以Y轴为参考线的对齐 感觉似曾相识貌似和tex
          -o-box-align:start | end | center | baseline | stretch;
    }
 </pre>
-<a href="http://jsbin.com/bipaka/102/edit" title＝"box－align子元素对齐测试" target="_blank">box－align子元素对齐测试</a><p>
+<a href="http://jsbin.com/bipaka/130/edit" title＝"box－align子元素对齐测试" target="_blank">box－align子元素对齐测试</a><p>
 有了这个属性，垂直居中貌似可以少写俩个子层了，来尝试一下<a href="http://jsbin.com/fowaya/27/edit" title＝"box－align垂直居中" target="_blank">box－align垂直居中测试</a>，ps 在测试过程中发现其实box-align会受到来自box-orient的影响<p>
 五、bok和box-pack box水平方向是上对齐<p>
 通过上面的box－align，实现优化版的垂直居中 但是父层还有一个margin：npx auto；很可恶要想个办法消灭它 box－pack出现了 既然盒子提供来垂直对齐，没道理没有水平对齐，下面是box－align属性值：
