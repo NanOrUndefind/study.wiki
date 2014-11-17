@@ -55,5 +55,45 @@ box－origent所具有的属性：
          -o-box-orient:horizontal | vertical | inline-axis | block-axis | inherit;
    }
 </pre>
-
- 
+box-orient中，inline-axis是默认值。且horizontal与inline-axis的表现，让子元素横排；而vertical与block-axis的表现，让元素竖列。
+ <a href="http://jsbin.com/bipaka/99/edit" title＝"box－origent子元素排列测试" target="_blank">box－origent子元素排列测试</a><p>
+这么看来元素可以竖列排序，貌似可以实现水平垂直居中，尝试一发 <a href="http://jsbin.com/fowaya/1/edit" title＝"box－origent尝试组合垂直居中体验" target="_blank">box－origent尝试组合垂直居中体验</a><p> 
+![div垂直居中](http://s8.mogucdn.com/pic/141117/1aq06z_ieydoylbmfrtonjzmqytambqmeyde_391x392.png)<p>
+html代码:
+![html代码演示](http://s8.mogucdn.com/pic/141117/1aq06z_ieydinlgguzdqnjzmqytambqgyyde_371x113.png)<p>
+css代码：
+<pre>
+  .parent{
+  width:400px;
+  height:400px;
+  background:pink;
+}
+.box{
+  display:box;
+  display:-webkit-box;
+  display:-moz-box;
+  display:-o-box;
+  box-orient:vertical;
+  -webkit-box-orient:vertical;
+  -moz-box-orient:vertical;
+  -o-box-orient:vertical;                                     
+  width:200px;
+  height:100%;
+  background:rgba(0,0,0,.3);
+  color:red;
+  clear:both;
+  margin:0 auto;
+}
+.son{
+  box-flex:1;
+  -webkit-box-flex:1;
+}
+.content{
+  text-align:center;
+  height:50px;
+  width:100%;
+  line-height:50px;
+  background:blue;
+}
+</pre>
+忽然发现确实好像可以虽然层多了一点效果出来了离开了夯长的代码和性能干扰
