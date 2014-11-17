@@ -8,11 +8,52 @@
 
 ### 2. css 3.0 － 曙光
 * 盒子的曙光 
->当我们一边在为了让元素垂直居中做这各式各样影响性能的代码时候，css3已经悄然接近了我们的工作中，随之而来是一批为了适应各种复杂条件下使用的测试用例以及属性，box也在这时被关注和使用，随着时间的变迁box经历了时间的迁移慢慢成flex（属性转化时间 2009 box 2011 flex－box 2012-至今 flex）。
+<p>
+当我们一边在为了让元素垂直居中做这各式各样影响性能的代码时候，css3已经悄然接近了我们的工作中，随之而来是一批为了适应各种复杂条件下使用的测试用例以及属性，box也在这时被关注和使用，随着时间的变迁box经历了时间的迁移慢慢成flex（属性转化时间 2009 box 2011 flex－box 2012-至今 flex）。
+<p>
 * 了解box特性
->单独靠box是无法完成水平垂直居中，毕竟双拳难敌四手，所以box需要一些帮手!接下来介绍box与他可爱的小伙伴只有了解了这些才能更好的利用box与它的小伙伴搭建属于我们的水平垂直居中的盒子。
-> 一、box 盒模型
-   <pre>   display:box;
-       display:-webkit-box;</pre>
+<p>
+单独靠box是无法完成水平垂直居中，毕竟双拳难敌四手，所以box需要一些帮手!接下来介绍box与他可爱的小伙伴只有了解了这些才能更好的利用box与它的小伙伴搭建属于我们的水平垂直居中的盒子。
+<p>
+一、box 盒模型
+<pre>   display:box;
+       display:-webkit-box;
+       display:-moz-box;
+       display:-o-box;
+</pre>
+box起初作为display的新属性的方式出现，box的属性正如它的英文名字一般--盒子;盒子的定义决定了他是包容的，值得一提的是 这家伙默认是要求子代的，哪怕是li这样固执的竖列元素，也会改变成横向的 <a href="http://jsbin.com/bipaka/2/edit" title＝"box默认排列方式" target="_blank">box默认排列方式</a>。<p>
+二、box 与 box-flex关系<p>
+flex英文弹性 box-flex:弹性盒子,box-flex设置于子元素上效果用于设置子元素的宽度或高度 box-flex只接受不代单位的数字例如：
+<pre>   .box{
+         display:box;
+         display:-webkit-box;
+         display:-moz-box;
+         display:-o-box;
+       }
+       .son{
+         box-flex:1;
+         -webkit-box-flex:1;
+         -moz-box-flex:1;
+         -o-box-flex:1;
+       }
+</pre>
+son子层的宽度或高度计算公式为 
+<pre>1 flex = meanWidth = (parentWidth-固定Width)/merge(sonFlex) 或 1 flex = meanHeight = (parentHeight-固定Height)/merge(sonFlex)</pre> 
+其中merge(sonFlex) 指的是所有子元素中flex累加的和；算数得出结果为平均1flex 所获得的值 再用单个子元素的 flex倍数＊meanWidth 或 meanHeight 就可以得到自己的高或宽，ps：当son中存在box-flex时box所作用轴上的设置数值时设置对应的width或height为无效。 <a href="http://jsbin.com/bipaka/31/edit" title＝"box-flex弹性盒子测试" target="_blank">box-flex弹性盒子测试</a><p>
+三、box与box-orient 霸道总裁是如何承包鱼塘的<p>
+读完box-flex突然来了灵感，既然box-flex是自适应的，是不是意味着如果我们能让box，要求子元素竖向排列就可以完成。想是解决不了问题的，这个时候box-orient起到作用了。如果说box是君王那么box-orient即是将军，box-orient决定了子元素排列方向；来看看具体
+box－origent所具有的属性：
+<pre>
+    .box{
+         display:box;
+         display:-webkit-box;
+         display:-moz-box;
+         display:-o-box;
+         box-orient:horizontal | vertical | inline-axis | block-axis | inherit;
+         -webkit-box-orient:horizontal | vertical | inline-axis | block-axis | inherit;
+         -moz-box-orient:horizontal | vertical | inline-axis | block-axis | inherit;
+         -o-box-orient:horizontal | vertical | inline-axis | block-axis | inherit;
+   }
+</pre>
 
  
