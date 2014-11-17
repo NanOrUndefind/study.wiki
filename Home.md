@@ -130,9 +130,9 @@ box-align盒子对齐以Y轴为参考线的对齐 感觉似曾相识貌似和tex
 <a href="http://jsbin.com/bipaka/111/edit" title＝"box－pack子元素对齐测试" target="_blank">box－pack子元素对齐测试</a><p>
 这个属性完全可以用在我们的垂直居中上面 这样我们可以完全依靠父层来完成子层垂直居中 <a href="http://jsbin.com/fowaya/34/edit" title＝"垂直居中最终结果" target="_blank">垂直居中最终测试</a><p>
 效果图：<p>
-![垂直居中效果图](http://s6.mogucdn.com/pic/141117/1aq06z_ieydsmbrmizwenjzmqytambqmmyde_203x300.png)
+![垂直居中效果图](http://s6.mogucdn.com/pic/141117/1aq06z_ieydsmbrmizwenjzmqytambqmmyde_203x300.png)<p>
 html代码：<p>
-![html代码](http://s20.mogucdn.com/pic/141117/1aq06z_ieydindbga2wenjzmqytambqmeyde_335x50.png)
+![html代码效果图](http://s20.mogucdn.com/pic/141117/1aq06z_ieydindbga2wenjzmqytambqmeyde_335x50.png)<p>
 css代码：
 <pre>
 .box{
