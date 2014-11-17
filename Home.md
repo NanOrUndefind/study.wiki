@@ -12,9 +12,7 @@
 * 了解box特性
   单独靠box是无法完成水平垂直居中，毕竟双拳难敌四手，所以box需要一些帮手!接下来介绍box与他可爱的小伙伴只有了解了这些才能更好的利用box与它的小伙伴搭建属于我们的水平垂直居中的盒子。
 > 一、box 盒子
-   <pre><code>
-       display:box;
-       display:-webkit-box;
-    </code></pre>
+   <pre>display:box;
+       display:-webkit-box;</pre>
 
  
