@@ -38,7 +38,8 @@ flex英文弹性 box-flex:弹性盒子,box-flex设置于子元素上效果用于
        }
 </pre>
 son子层的宽度或高度计算公式为 
-<pre>1 flex = meanWidth = (parentWidth-固定Width)/merge(sonFlex) 或 1 flex = meanHeight = (parentHeight-固定Height)/merge(sonFlex);特殊情况 固定宽度解释:第一层级上的子元素width之和 包括flex与width同现情况下，因此子层的实际practicalWidth ＝ originalWidth + numFlex*meanWidth </pre> 
+<pre>1 flex = meanWidth = (parentWidth-固定Width)/merge(sonFlex) 或 1 flex = meanHeight = (parentHeight-固定Height)/merge(sonFlex); </pre> 
+**_特殊情况 固定宽度解释:第一层级上的子元素width之和 包括flex与width同现情况下，因此子层的实际practicalWidth ＝ originalWidth + numFlex*meanWidth_**
 其中merge(sonFlex) 指的是所有子元素中flex累加的和；算数得出结果为平均1flex 所获得的值 再用单个子元素的 flex倍数＊meanWidth 或 meanHeight 就可以得到自己的高或宽，ps：当son中存在box-flex时box所作用轴上的设置数值时设置对应的width或height为无效。 <a href="http://jsbin.com/bipaka/31/edit" title＝"box-flex弹性盒子测试" target="_blank">box-flex弹性盒子测试</a><p>
 三、box与box-orient 霸道总裁是如何承包鱼塘的<p>
 读完box-flex突然来了灵感，既然box-flex是自适应的，是不是意味着如果我们能让box，要求子元素竖向排列就可以完成。想是解决不了问题的，这个时候box-orient起到作用了。如果说box是君王那么box-orient即是将军，box-orient决定了子元素排列方向；来看看具体
